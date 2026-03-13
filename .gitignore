@@ -1,0 +1,54 @@
+# Dependencias Node.js
+node_modules/
+
+# Variables de entorno (contiene rutas y config local)
+.env
+.env.local
+.env.*.local
+
+# Bases de datos SQLite
+db/*.db
+db/*.db-journal
+*.sqlite
+*.sqlite3
+
+# Salida generada (gráficos, reportes)
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+.eggs/
+*.egg-info/
+*.egg
+
+# Prefect
+.prefect/
+
+# Archivos temporales
+*.tmp
+*.temp
+~*
+~WRL*
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs y editores
+.idea/
+.vscode/
+*.sublime-*
+
+# Logs
+*.log
+logs/

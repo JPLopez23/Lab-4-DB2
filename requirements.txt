@@ -1,0 +1,6 @@
+pandas==2.2.0
+python-dotenv==1.0.1
+prefect==2.14.21
+matplotlib==3.8.2
+seaborn==0.13.1
+schedule==1.2.1
